@@ -1,0 +1,10 @@
+.vs/
+.vs/config/
+.vs/ConsoleApp1/
+**/.vs/
+bin/
+obj/
+Debug/
+Release/
+*.user
+*.suo
